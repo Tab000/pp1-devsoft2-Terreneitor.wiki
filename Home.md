@@ -1,6 +1,6 @@
 1. Requerimientos funcionales y no funcionales (RF y NRF)
 
-
+gdfgdgdfgdhfdfhdfhfdhfdhdhdfhfdhfdhdf
 2. Diez historias de usuario (con criterios de aceptación)
 
 
